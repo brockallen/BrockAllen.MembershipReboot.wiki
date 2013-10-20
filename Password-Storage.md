@@ -7,3 +7,5 @@ The iteration count defaults to the [OWASP recommended](https://www.owasp.org/in
 `
 
 Any value less than or equal to 0 will be treated as 1000.
+
+This value will be stored per-account, so different users might have a different iteration count.
