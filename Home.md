@@ -4,7 +4,8 @@
 
 * [Overview](wiki/Overview)
 * [NuGet](wiki/NuGet)
-* [Database Design](wiki/Database-Design)
+* [General Design](wiki/General-Design)
+* * [Database Configuration](wiki/Database-Configuration)
 
 ## Features
 * [Multi-Tenancy](wiki/Multi-Tenancy)
