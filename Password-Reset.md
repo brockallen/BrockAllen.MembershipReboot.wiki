@@ -1,1 +1,3 @@
-a
+MembershipReboot allows a user to reset their password. This is performed by emailing the user a reset code to confirm their intent. Once the user has verified their request by providing the reset code to the application, then a new password may be entered.
+
+To initiate the password reset, the UserAccountService provides the ResetPassword API. This generates the reset code and raises an event to email the code to the user. Your application will then need to provide the user interface for accepting the code from the user and then can confirm the code with the ChangePasswordFromResetKey on the UserAccountService. 
