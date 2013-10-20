@@ -1,12 +1,10 @@
-# Documentation
-
-## Introduction
+# Introduction
 
 * [Overview](wiki/Overview)
 * [NuGet](wiki/NuGet)
 * [General Design](wiki/General-Design)
 
-## Features
+# Features
 * [Multi-Tenancy](wiki/Multi-Tenancy)
 * [Account Verification](wiki/Account-Verification)
 * [Hashed Password Storage](wiki/Password-Storage)
