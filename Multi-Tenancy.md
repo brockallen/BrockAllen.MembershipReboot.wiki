@@ -1,0 +1,15 @@
+MembersipReboot supports multi-tenancy. A tenant is simply a logical grouping of different users. This means that two different tenants can each have a user with the same username. Two users in the same tenant can not have the same username.
+
+Multi-tenancy is a boolean flag and can be configured either via the SecuritySettings.MultiTenant property, or in the config file:
+
+`
+<membershipReboot multiTenant="true" />
+`
+
+If multi-tenancy is being used, then it is required that the UserAccountService APIs that accept a tenant as the first parameter be used. This way each operation is explicit about which tenant to use. 
+
+If multi-tenancy is not being used, then it is not necessary to use UserAccountService APIs that accept a tenant as the first parameter. In fact, the tenant parameter will be ignored and a default value will be used for the tenant when storing the UserAccount in the database. It is possible to configure this default value -- it is a string value and can be configured either via the SecuritySettings.DefaultTenant property, or in the config file:
+
+`
+<membershipReboot defaultTenant="SomeName" />
+`
