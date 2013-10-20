@@ -4,9 +4,10 @@
 
 * [Overview](wiki/Overview)
 * [NuGet](wiki/NuGet)
-* Database Storage
+* [Database Design](wiki/Database-Design)
 
 ## Features
-* Password Storage
+* [Multi-Tenancy](wiki/Multi-Tenancy)
+* [Hashed Password Storage](wiki/Password-Storage)
 * 
 
