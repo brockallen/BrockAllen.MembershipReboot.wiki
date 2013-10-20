@@ -2,7 +2,7 @@
 
 ## Introduction
 
-* [wiki/Overview](Overview)
+* [Overview](Overview)
 * [NuGet](NuGet)
 * Database Storage
 
