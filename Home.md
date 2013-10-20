@@ -4,11 +4,22 @@
 * [NuGet](wiki/NuGet)
 * [General Design](wiki/General-Design)
 
+# Configuration
+* [Security Settings Configuration](wiki/Security-Settings-Configuration)
+* [Email Configuration](wiki/Email-Configuration)
+* [SMS Configuration](wiki/SMS-Configuration)
+* [EF Database Configuration](wiki/EF-Configuration)
+
 # Features
 * [Multi-Tenancy](wiki/Multi-Tenancy)
 * [Account Verification](wiki/Account-Verification)
 * [Hashed Password Storage](wiki/Password-Storage)
 * [Password Authentication](wiki/Password-Authentication)
 * [Password Guessing Prevention](wiki/Password-Guessing-Prevention)
+* [Password Reset](wiki/Password-Reset)
+* [Two-Factor Authentication](wiki/Two-Factor-Authentication)
+* [Username Reminder](wiki/Username-Reminder)
+* [Change Username](wiki/Change-Username)
+* [Change Email](wiki/Change-Email)
 * [Claims-aware](wiki/Claims-aware-identies)
 * [Deleting/Closing Accounts](wiki/Closing-Accounts)
