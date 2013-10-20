@@ -6,6 +6,7 @@
 
 # Configuration
 * [Security Settings Configuration](wiki/Security-Settings-Configuration)
+* [URL Configuration](wiki/URL-Configuration)
 * [Email Configuration](wiki/Email-Configuration)
 * [SMS Configuration](wiki/SMS-Configuration)
 * [EF Database Configuration](wiki/EF-Configuration)
