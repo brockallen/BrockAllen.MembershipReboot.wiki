@@ -9,5 +9,5 @@
 ## Features
 * [Multi-Tenancy](wiki/Multi-Tenancy)
 * [Hashed Password Storage](wiki/Password-Storage)
-* 
-
+* [Password Guessing Prevention](wiki/Password-Guessing-Prevention)
+* [Claims-aware](wiki/Claims-aware-identies)
