@@ -8,4 +8,4 @@ If desired, the iteration count can be set explicitly either on the SecuritySett
 <membershipReboot passwordHashingIterationCount="0" />
 `
 
-Any value less than or equal to 0 will be treated as 1000.
+Any value less than or equal to 0 will be treated as the dynamically determined default.
