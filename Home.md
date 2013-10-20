@@ -13,6 +13,7 @@
 # Features
 * [Multi-Tenancy](wiki/Multi-Tenancy)
 * [Account Verification](wiki/Account-Verification)
+* [Deleting/Closing Accounts](wiki/Closing-Accounts)
 * [Hashed Password Storage](wiki/Password-Storage)
 * [Password Authentication](wiki/Password-Authentication)
 * [Password Guessing Prevention](wiki/Password-Guessing-Prevention)
@@ -21,5 +22,7 @@
 * [Username Reminder](wiki/Username-Reminder)
 * [Change Username](wiki/Change-Username)
 * [Change Email](wiki/Change-Email)
+* [Change Mobile](wiki/Change-Mobile)
 * [Claims-aware](wiki/Claims-aware-identies)
-* [Deleting/Closing Accounts](wiki/Closing-Accounts)
+* [External Logins](wiki/External-Logins)
+* [Account Activity Events](wiki/Account-Events)
