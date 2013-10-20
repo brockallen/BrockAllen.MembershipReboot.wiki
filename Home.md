@@ -25,4 +25,5 @@
 * [Change Mobile](wiki/Change-Mobile)
 * [Claims-aware](wiki/Claims-aware-identies)
 * [External Logins](wiki/External-Logins)
+* [Validation](wiki/Validation)
 * [Account Activity Events](wiki/Account-Events)
