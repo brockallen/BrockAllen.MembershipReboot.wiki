@@ -1,0 +1,1 @@
+MembershipReboot implements logic to detect password brute force attacks. If this is detected, then the account will be locked such for a duration that that user will not allowed to be login. 
