@@ -2,8 +2,8 @@
 
 ## Introduction
 
-* [Overview](Overview)
-* [NuGet](NuGet)
+* [Overview](wiki/Overview)
+* [NuGet](wiki/NuGet)
 * Database Storage
 
 ## Features
