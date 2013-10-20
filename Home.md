@@ -13,6 +13,7 @@
 # Features
 * [Multi-Tenancy](wiki/Multi-Tenancy)
 * [Account Verification](wiki/Account-Verification)
+* [Login After Account Creation](wiki/Login-After-Account-Creation)
 * [Deleting/Closing Accounts](wiki/Closing-Accounts)
 * [Hashed Password Storage](wiki/Password-Storage)
 * [Password Authentication](wiki/Password-Authentication)
