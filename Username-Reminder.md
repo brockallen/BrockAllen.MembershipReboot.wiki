@@ -1,1 +1,1 @@
-MembershipReboot can notify a user of their username, should it be forgotten. This is available on the SendUsernameReminder on the UserAccountService. This triggers a UsernameReminderRequestedEvent event and can be delivered to the user either via the built-in email notification handlers or from a custom mechanism for notifying the user.
+MembershipReboot can notify a user of their username, should it be forgotten. This is available on the SendUsernameReminder on the UserAccountService and triggers an email notification sent to the user.
