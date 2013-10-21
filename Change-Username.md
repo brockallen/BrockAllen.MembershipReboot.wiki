@@ -1,1 +1,1 @@
-a
+MembershipReboot allows for a user to change their username. This operation is performed via the ChangeUsername API on the UserAccountService. If MembershipReboot is configured to use the email as the username this API will fail and the application should use the ChangeEmail API instead.
