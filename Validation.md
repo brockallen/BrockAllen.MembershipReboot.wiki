@@ -1,1 +1,5 @@
-a
+MembershipReboot has several locations where validation is performed. There is built-in validation for the UserAccount, such as email address format, unique username and email (per tenant). There is also the ability for an application developer to add custom validation. Custom validation is configured on the MembershipRebootConfiguration class.
+
+There is support for custom validation specifically for the Username, Password, and/or Email on a UserAccount by registering an IValidator with the RegisterUsernameValidator, RegisterPasswordValidator or the RegisterEmailValidator on the MembershipRebootConfiguration class.
+
+There is also support for custom validation on operational events on the UserAccount class. When the operations on performed on the UserAccount class, a UserAccountEvent derived event is raised. Your application can then be notified by implementing IEventHandler&lt;T>, where T is the event taking place. Your validation logic will be involved prior to the UserAccount data persistence and you can prevent the operation from completing by raising a ValidationException. Your custom validator would be registered with the AddValidationHandler on the MembershipRebootConfiguration class. 
