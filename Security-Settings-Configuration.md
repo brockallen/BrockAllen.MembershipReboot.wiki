@@ -14,6 +14,8 @@ The SecuritySettings class provides settings to control various security options
 
 These values can be defaulted via a custom configuration element in the configuration file:
 
+`kdfljhkldfjkldfjkldfd`
+
 `<configuration>
   <configSections>
     <section name="membershipReboot" type="BrockAllen.MembershipReboot.SecuritySettings, BrockAllen.MembershipReboot" />
