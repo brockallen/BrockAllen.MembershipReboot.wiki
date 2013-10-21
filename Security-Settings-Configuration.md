@@ -15,12 +15,12 @@ The SecuritySettings class provides settings to control various security options
 These values can be defaulted via a custom configuration element in the configuration file:
 
 `
-<configuration>
-  <configSections>
-    <section name="membershipReboot" type="BrockAllen.MembershipReboot.SecuritySettings, BrockAllen.MembershipReboot" />
+&lt;configuration>
+  &lt;configSections>
+    &lt;section name="membershipReboot" type="BrockAllen.MembershipReboot.SecuritySettings, BrockAllen.MembershipReboot" />
   </configSections>
 
-  <membershipReboot requireAccountVerification="true" emailIsUsername="false" multiTenant="false" passwordHashingIterationCount="0" accountLockoutDuration="00:01:00" passwordResetFrequency="0" />
+  &lt;membershipReboot requireAccountVerification="true" emailIsUsername="false" multiTenant="false" passwordHashingIterationCount="0" accountLockoutDuration="00:01:00" passwordResetFrequency="0" />
 </configuration>
 `
 
