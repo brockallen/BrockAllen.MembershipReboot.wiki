@@ -13,6 +13,7 @@ The SecuritySettings class provides settings to control various security options
 * PasswordResetFrequency (int, default: disabled) : Number of days before passwords should be reset. Value of "0" indicates reset is not required.
 
 These values can be defaulted via a custom configuration element in the configuration file:
+
 `
 <configuration>
   <configSections>
