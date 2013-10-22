@@ -1,1 +1,3 @@
-sd
+In MembershipReboot for mobile phone confirmation and mobile phone two-factor authentication, SMS messages are used. This requires the hosting application to provide SMS support. This is implemented in a similar way that email messages are handled -- there is an event handler for the pertinent events. 
+
+MembershipReboot provides a SmsEventHandler base class that sends the SMS messages for the correct events, but a derived class is required to actually deliver the SMS messages. This must be implemented by the hosting application. This SmsEventHandler derived class would then need to be registered with on the AddEventHandler API on MembershipRebootConfiguration class.
