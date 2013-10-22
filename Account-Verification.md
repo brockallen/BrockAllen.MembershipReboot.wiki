@@ -2,8 +2,6 @@ MembershipReboot can be configured to require account verification. This is perf
 
 Account verification can be disabled by setting the the boolean flag via the SecuritySettings.RequireAccountVerification property, or in the config file:
 
-`
-<membershipReboot requireAccountVerification="false" />
-`
+    <membershipReboot requireAccountVerification="false" />
 
-The default is true.
+The default is `true`.
