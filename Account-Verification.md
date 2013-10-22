@@ -4,4 +4,4 @@ Account verification can be disabled by setting the the boolean flag via the Sec
 
     <membershipReboot requireAccountVerification="false" />
 
-The default is `true`.
+The default is true.
