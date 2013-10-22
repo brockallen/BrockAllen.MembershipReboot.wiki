@@ -6,4 +6,4 @@ If you do not want to allow an account to be deleted, then configure the boolean
 
     <membershipReboot allowAccountDeletion="false" />
 
-The default is `true`.
+The default is true.
