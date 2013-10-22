@@ -4,8 +4,6 @@ MembershipReboot has a flexible approach to accounts being closed. Accounts can 
 
 If you do not want to allow an account to be deleted, then configure the boolean flag via the SecuritySettings.AllowAccountDeletion property, or in the config file:
 
-`
-<membershipReboot allowAccountDeletion="false" />
-`
+    <membershipReboot allowAccountDeletion="false" />
 
-The default is true.
+The default is `true`.
