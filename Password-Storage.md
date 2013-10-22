@@ -4,8 +4,6 @@ The hashing iteration count defaults to the [OWASP recommended](https://www.owas
 
 If desired, the iteration count can be set explicitly either on the SecuritySettings.PasswordHashingIterationCount property on in the config file:
 
-`
-<membershipReboot passwordHashingIterationCount="0" />
-`
+    <membershipReboot passwordHashingIterationCount="0" />
 
 Any value less than or equal to 0 will be treated as the dynamically determined default.
