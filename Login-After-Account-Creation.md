@@ -2,4 +2,4 @@ MembershipReboot supports the ability to prevent a user from logging in after an
 
     <membershipReboot allowLoginAfterAccountCreation="false" />
 
-The default value `true`.
+The default value true.
