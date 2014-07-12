@@ -29,3 +29,19 @@ These values can be defaulted via a custom configuration element in the configur
     </configuration>
 
 Alternatively, these values can either be set in code when creating the MembershipRebootConfiguration (which is needed by the UserAccountService).
+
+```c#
+//Ninject
+var configuration = new MembershipRebootConfiguration
+        {
+            EmailIsUsername = true,
+            MultiTenant = false,
+            RequireAccountVerification = true,
+            AllowLoginAfterAccountCreation = true
+        };
+
+configuration.ConfigurePasswordComplexity();//ensures proper password complexity
+
+kernel.Bind<MembershipRebootConfiguration>().ToConstant(configuration);
+kernel.Bind<UserAccountService>().ToSelf();
+```
