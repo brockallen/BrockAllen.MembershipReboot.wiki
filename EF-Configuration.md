@@ -8,7 +8,7 @@ The DefaultUserAccountRepository requires a connection string in the configurati
            providerName="System.Data.SqlServerCe.4.0" />
     </connectionStrings>
 
-But can be configured to use a different connection string name by passing the name to the constructor of `DefaultUserAccountRepository` class:
+But, it can also be configured to use a different connection string name by passing the name to the constructor of `DefaultUserAccountRepository` class:
 
     <connectionStrings>
       <add name="MyName" 
