@@ -41,3 +41,16 @@ public class UserAccount
         }
     }
 ```
+
+```xml
+<connectionStrings>
+    <add name="DefaultConnection" 
+           connectionString="Data Source=|DataDirectory|MembershipReboot.sdf" 
+           providerName="System.Data.SqlServerCe.4.0" />
+</connectionStrings>
+```
+
+```c#
+//Dependency Injection with Ninject
+kernel.Bind<IUserAccountRepository>().To<DefaultUserAccountRepository>().InRequestScope().WithConstructorArgument("name", "DefaultConnection");
+```
