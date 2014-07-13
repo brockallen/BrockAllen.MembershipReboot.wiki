@@ -10,6 +10,9 @@
 * [SMS Configuration](wiki/SMS-Configuration)
 * [EF Database Configuration](wiki/EF-Configuration)
 
+# Articles
+* [Get Started](http://pmbanugo.wordpress.com/2014/07/12/getting-started-with-membershipreboot/)
+
 # Features
 * [Multi-Tenancy](wiki/Multi-Tenancy)
 * [Account Verification](wiki/Account-Verification)
