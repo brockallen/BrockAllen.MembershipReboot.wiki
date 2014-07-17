@@ -12,6 +12,8 @@
 
 # Articles
 * [Get Started](http://pmbanugo.wordpress.com/2014/07/12/getting-started-with-membershipreboot/)
+* [How login and two factor authentication brute force attacks are mitigated]
+(http://brockallen.com/2014/02/10/how-membershipreboot-mitigates-login-and-two-factor-authentication-brute-force-attacks/)
 
 # Features
 * [Multi-Tenancy](wiki/Multi-Tenancy)
