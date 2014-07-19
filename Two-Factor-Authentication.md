@@ -4,4 +4,4 @@ This coordination will be performed if your application uses the AuthenticationS
 
 To accept client certificates, it will be necessary to configure IIS for client certificates.
 
-To send SMS messages, it will be necessary for your application to have registered a custom SmsEventHandler as demonstrated in the samples.
+To send SMS messages, it will be necessary for your application to have registered a custom [SmsEventHandler as demonstrated in the samples] (https://github.com/brockallen/BrockAllen.MembershipReboot/wiki/SMS-Configuration).
