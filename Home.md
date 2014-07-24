@@ -33,3 +33,7 @@
 * [External Logins](wiki/External-Logins)
 * [Validation](wiki/Validation)
 * [Account Activity Events](wiki/Account-Events)
+
+# Others
+* [Implementing A Custom Storage Mechanism]
+(https://github.com/brockallen/BrockAllen.MembershipReboot/wiki/Implementing-A-Custom-Storage-Mechanism)
