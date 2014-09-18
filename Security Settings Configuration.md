@@ -29,7 +29,7 @@ These values can be defaulted via a custom configuration element in the configur
            passwordResetFrequency="0" />
     </configuration>
 
-Alternatively, these values can either be set in code when creating the MembershipRebootConfiguration (which is needed by the UserAccountService).
+Alternatively, these values can either be set in code when creating the `MembershipRebootConfiguration` (which is needed by the `UserAccountService`).
 
 ```c#
 //Ninject
@@ -45,4 +45,12 @@ configuration.ConfigurePasswordComplexity();//ensures proper password complexity
 
 kernel.Bind<MembershipRebootConfiguration>().ToConstant(configuration);
 kernel.Bind<UserAccountService>().ToSelf();
+```
+
+Or using the `SecuritySettings` class which then will passed to the `MembershipRebootConfiguration` class
+```c#
+SecuritySettings securitySettings = new SecuritySettings();
+securitySettings.AllowLoginAfterAccountCreation = true;
+
+var config = new MembershipRebootConfiguration(securitySettings);
 ```
