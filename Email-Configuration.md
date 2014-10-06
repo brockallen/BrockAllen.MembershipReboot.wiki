@@ -21,10 +21,9 @@ Below is an example of creating all of these objects together:
     var config = new MembershipRebootConfiguration();
 
     var appinfo = new AspNetApplicationInformation("Test", "Test Email Signature",
-        "UserAccount/Login", 
-        "UserAccount/Register/Confirm/",
-        "UserAccount/Register/Cancel/",
-        "UserAccount/PasswordReset/Confirm/",
-        "UserAccount/ChangeEmail/Confirm/");
+                "UserAccount/Login", 
+                "UserAccount/ChangeEmail/Confirm/",
+                "UserAccount/Register/Cancel/",
+                "UserAccount/PasswordReset/Confirm/");
     var emailFormatter = new EmailMessageFormatter(appinfo);
     config.AddEventHandler(new EmailAccountEventsHandler(emailFormatter));
