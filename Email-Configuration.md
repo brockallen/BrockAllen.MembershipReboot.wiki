@@ -27,8 +27,4 @@ Below is an example of creating all of these objects together:
         "UserAccount/PasswordReset/Confirm/",
         "UserAccount/ChangeEmail/Confirm/");
     var emailFormatter = new EmailMessageFormatter(appinfo);
-    if (config.Settings.RequireAccountVerification)
-    {
-        config.AddEventHandler(new EmailAccountCreatedEventHandler(emailFormatter));
-    }
     config.AddEventHandler(new EmailAccountEventsHandler(emailFormatter));
