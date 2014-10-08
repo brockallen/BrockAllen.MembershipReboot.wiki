@@ -27,3 +27,7 @@ Below is an example of creating all of these objects together:
                 "UserAccount/PasswordReset/Confirm/");
     var emailFormatter = new EmailMessageFormatter(appinfo);
     config.AddEventHandler(new EmailAccountEventsHandler(emailFormatter));
+
+Then you can register it
+
+    kernel.Bind<MembershipRebootConfiguration>().ToConstant(config)
