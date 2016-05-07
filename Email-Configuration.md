@@ -1,4 +1,4 @@
-For certain operations in MembersipReboot, it is necessary to send emails for the operation to be successful. It is expected that the hosting application makes an SMTP server available for use.
+For certain operations in MembershipReboot, it is necessary to send emails for the operation to be successful. It is expected that the hosting application makes an SMTP server available for use.
 
 In order to support email notifications, a few things need to be configured. First, email notifications are handled as part of the MembershipReboot eventing system. As operations occur on the UserAccount, an event is raised to indicate the operation. This is how the email notifications are implemented -- they handle certain events and send the email as their event processing.
 
