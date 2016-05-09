@@ -4,7 +4,7 @@ You can configure the number of failed password attempts before an account is lo
 
     <membershipReboot accountLockoutFailedLoginAttempts="5" />
 
-The default value is 10.
+The default value is 5.
 
 You can configure the duration the account is locked out after the failed password threshold is met. This is done as a TimeSpan on the SecuritySettings.AccountLockoutDuration property, or in the config file:
 
